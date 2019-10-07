@@ -1,5 +1,7 @@
 > # Features When User Not Logged In
 
+***
+
 ### 1. App First Launch Page
 ![ App First Launch Page](https://github.com/rhidoy/apk/blob/master/screenshots/1.png)
 ### 2. Selected Location As City
@@ -9,7 +11,7 @@
 ### 4. Selected Location as Division 
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/3.png)
 ### 5. Search Location Results as Text
-![](https://github.com/rhidoy/apk/blob/master/screenshots/4.png))
+![](https://github.com/rhidoy/apk/blob/master/screenshots/4.png)
 ### 6.Location selected from Search Result 
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/5.png)
 
@@ -111,13 +113,15 @@
 ### 53. Verification Running with OTP 
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/44.png)
 ### 54. Password Recovery Page 
-![](https://github.com/rhidoy/apk/blob/master/screenshots/44_1.png)
+![](https://github.com/rhidoy/apk/blob/master/screenshots/44_.png)
 ### 55. Sign In Page
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/45.png)
 ### 56. Tried Sign in with invalid format number and showing number not valid
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/46.png)
 ### 57. Sign In Page Password was wrong 
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/47.png)
+
+***
 
 > # Features When User Logged In
 
@@ -203,7 +207,7 @@
 ### 95. Post Details Page Sent Message Sent Successfully
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/96.png)
 ### 96. Chat Page after Sent the Message Successfully
-![](https://github.com/rhidoy/apk/blob/master/screenshots/95.png)
+![](https://github.com/rhidoy/apk/blob/master/screenshots/97.png)
 
 ### 97. Post Update/Edit Page
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/76.png)
