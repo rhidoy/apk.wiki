@@ -201,7 +201,7 @@
 ### 92. Post Details Page showing Edit Icon in Menu when user is Logged In  
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/75.png)
 ### 93. Post Details Page Sent Message Window for Other User
-![](https://github.com/rhidoy/apk/blob/master/screenshots/95.png)
+![](https://github.com/rhidoy/apk/blob/master/screenshots/94.png)
 ### 94. Post Details Page Sent Message Typing
 ![](https://github.com/rhidoy/apk/blob/master/screenshots/95.png)
 ### 95. Post Details Page Sent Message Sent Successfully
