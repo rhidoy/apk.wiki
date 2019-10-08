@@ -99,7 +99,7 @@
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/71.png" width="200">
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/72.png" width="200">
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/73.png" width="200">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/74.png" width="200">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/74.png" width="800">
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/75.png" width="200">
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/94.png" width="200">
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/95.png" width="200">
@@ -122,10 +122,10 @@
 ***
 
 * # Landscape Screenshots
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/31.png" width="400">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/32.png" width="400">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/33.png" width="400">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/34.png" width="400">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/36.png" width="400">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/30.png" width="400">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/35.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/31.png" width="800">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/32.png" width="800">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/33.png" width="800">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/34.png" width="800">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/36.png" width="800">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/30.png" width="800">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/35.png" width="800">
