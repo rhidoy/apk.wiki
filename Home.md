@@ -122,10 +122,10 @@
 ***
 
 * # Landscape Screenshots
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/31.png" width="200">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/32.png" width="200">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/33.png" width="200">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/34.png" width="200">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/36.png" width="200">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/30.png" width="200">
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/35.png" width="200">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/31.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/32.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/33.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/34.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/36.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/30.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/35.png" width="400">
