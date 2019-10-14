@@ -9,7 +9,7 @@
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/2.png" width="400">
 
 ### 2. Selected Location in Landscape Mode
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/36.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/36.png" width="800">
 
 ### 3. Selected Location as Division 
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/3.png" width="400">
@@ -25,20 +25,20 @@
 ### 6. To-Let Post Lists Page 
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/6.png" width="400">
 
-### 7. To-Let App NAvigation  View 
+### 7. To-Let App Navigation  View 
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/6.png" width="400">
 
 ### 8. To-Let Post Lists Page when Data Connection Interrupt Showing Notification
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/102.png" width="400">
 
 ### 9. To-Let Post Lists in Landscape Mode
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/30.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/30.png" width="800">
 
 ### 10. To-Let Post Filter Window
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/7.png" width="400">
 
 ### 11. To-Let Post Filter Window in Landscape Mode
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/35.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/35.png" width="800">
 
 ### 12. Searching Post by Any Text
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/23.png" width="400">
@@ -67,7 +67,7 @@
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/8.png" width="400">
 
 ### 20. Post Details Page in Landscape Mode 
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/31.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/31.png" width="800">
 
 ### 21. Post Details switching to next image 
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/8_1.png" width="400">
@@ -109,13 +109,13 @@
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/12.png" width="400">
 
 ### 34. Post Author Page in Landscape Mode
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/32.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/32.png" width="800">
 
 ### 35. Post Author All Post List
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/13.png" width="400">
 
 ### 36. Post Author All Post List in Landscape Mode
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/33.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/33.png" width="800">
 
 ### 37. Post Details from Author Profile as There is no Clickable Link in Author Name 
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/20.png" width="400">
@@ -124,7 +124,7 @@
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/14.png" width="400">
 
 ### 39. Post Author All Review List in Landscape Mode
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/34.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/34.png" width="800">
 
 ### 40. Review Details Text 
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/15.png" width="400">
@@ -194,12 +194,16 @@
 
 ### 60. Notification Page 
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/50.png" width="400">
+
 ### 61. Own Profile Post List
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/51.png" width="400">
+
 ### 62. Own Profile Page Showing Menu Icon in Post List 
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/87.png" width="400">
+
 ### 63. Own Profile Page Showing Popup Menu when Clicked Menu Icon
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/88.png" width="400">
+
 ### 64. Own Profile All Review
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/52.png" width="400">
 
@@ -286,7 +290,7 @@
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/73.png" width="400">
 
 ### 91. Post Published Screen Rotation but Still No Data Losses where those already submitted in Server
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/74.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/74.png" width="800">
 
 ***
 
@@ -356,10 +360,10 @@
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/110.png" width="400">
 
 ### 110. 7inc Tab Landscape Mode Post List
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/111.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/111.png" width="800">
 
 ### 111. 7inc Tab Landscape Mode Filter View
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/112.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/112.png" width="800">
 
 
 ***
@@ -373,13 +377,13 @@
 <img src="https://github.com/rhidoy/apk/blob/master/screenshots/114.png" width="400">
 
 ### 114. 10inc Tab Landscape Mode Post List
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/115.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/115.png" width="800">
 
 ### 115. 10inc Tab Landscape Mode Post List More
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/116.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/116.png" width="800">
 
 ### 116. 10inc Tab Landscape Mode Filter View
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/117.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/117.png" width="800">
 
 
 ***
@@ -387,10 +391,10 @@
 > # TV Screenshots
 
 ### 117. TV Tab Landscape Mode Post List
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/118.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/118.png" width="800">
 
 ### 118. TV Tab Landscape Mode Post List More
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/119.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/119.png" width="800">
 
 ### 119. TV Landscape Mode Filter View
-<img src="https://github.com/rhidoy/apk/blob/master/screenshots/120.png" width="400">
+<img src="https://github.com/rhidoy/apk/blob/master/screenshots/120.png" width="800">
