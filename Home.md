@@ -1,7 +1,7 @@
 # Welcome to the To-Let wiki!
 
 > # Menus:
-* [Signed APK ](https://github.com/rhidoy/apk/raw/master/app-release.apk)
+* [Play Store Link ](https://play.google.com/store/apps/details?id=tk.rhidoy.tolet)
 * [App Features and Technology Used](https://github.com/rhidoy/apk/wiki/App-Features)
 * [App Total Screens, Windows and Menus](https://github.com/rhidoy/apk/wiki/App-Total-Screens,-Windows-and-Menus)
 * [App Details Screenshot with Explanation](https://github.com/rhidoy/apk/wiki/App-Details-Screenshot-with-Explanation)
